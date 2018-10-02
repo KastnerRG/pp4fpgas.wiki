@@ -114,7 +114,7 @@ This folder must be organized as follows:
 * Folder **fir128_optimized4**: fir.h | fir.cpp | script.tcl | fir_csynth.rpt | fir_csynth.xml
 * Folder **fir128_optimized5**: fir.h | fir.cpp | script.tcl | fir_csynth.rpt | fir_csynth.xml
 * Folder **fir128_best**: fir.h | fir.cpp | script.tcl | fir_csynth.rpt | fir_csynth.xml
-* Folder **demo**: (*WES students only*) host.cpp | bitstream | results.[jpg|png]
+* Folder **demo**: (*WES students only*) host_fir.ipynb | bitstream | tcl file | results.[jpg|png]
 
 * *fir128_optimizedN* correspond to the architectures that you generated to answer the questions. You can have one or multiple, just make sure the code is readable (i.e., do not put multiple optimizations commented out in the same file).
 * *fir128_best* is the folder containing your best architecture.
