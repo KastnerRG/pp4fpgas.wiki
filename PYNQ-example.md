@@ -1,11 +1,11 @@
 # PYNQ Tutorial
 In this example we implement ``` f(x) = 2x``` as an IP on PYNQ. 
 
-## 1) Vivado_HLS: C/C++ to RTL
-In this section, you will write your code in C/C++, test it, and convert it to RTL using Vivad_HLS.
+## 1) Vivado HLS: C/C++ to RTL
+In this section, you will write your code in C/C++, test it, and convert it to RTL using Vivado&nbsp;HLS.
 
 ### 1.1) Write your code
-Open Vivado_HLS, create a new project, and name it **pynq_mul**.
+Open Vivado&nbsp;HLS, create a new project, and name it **pynq_mul**.
 
 ![new HLS project](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/images/pynq1.png)
 
@@ -58,7 +58,7 @@ Make sure that **mul_test.cpp** is open. Open **Directive** on right side and se
 ### 1.4) Synthesis and export your design
 Run C Synthesis and after finished, click on **export RTL** and export your design.
 
-At this point, you can exit and close Vivado_HLS.
+At this point, you can exit and close Vivado&nbsp;HLS.
 
 ## 2) Vivado: RTL to bitstream
 In this section, you will import your RTL code to Vivado and generate a bitstream.
@@ -81,7 +81,7 @@ Under **Project Manager**, click on **Create Block Design**
 ![block diagram](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/images/pynq9.png)
 
 ### 2.2) Import your design
-Under **Project Manager**, click on **IP Catalog**. Right click on the open window and select **Add Repository**. In the open window navigate to your Vivado_HLS project folder and select **pass_to_vivado_hls_folder\solution1\impl\ip**
+Under **Project Manager**, click on **IP Catalog**. Right click on the open window and select **Add Repository**. In the open window navigate to your Vivado&nbsp;HLS project folder and select **pass_to_vivado_hls_folder\solution1\impl\ip**
 
 ![import](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/images/pynq10.png)
 
