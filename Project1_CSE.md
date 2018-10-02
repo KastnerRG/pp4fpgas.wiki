@@ -63,7 +63,7 @@ The first step for the project is to get a functionally correct design working f
 You must complete the following  tasks:
 
 1. First, implement a functionally correct, but not optimized, 128 tap FIR filter. This is your *baseline* implementation.
-2. Then generate one or multiple designs that will help you answer the questions in [your report](project1 template). In your answers, you should reference the design that you generated for your experiment. You can reference the same design from multiple answers. Your resulting code must always be functionally correct, i.e., match the golden output. In your report you need to clearly answer the effect of following optimizations on your design. You can test other optimizations as you wish, but you do not need to include in the report.
+2. Then generate one or multiple designs that will help you answer the questions in [your report](project1-template). In your answers, you should reference the design that you generated for your experiment. You can reference the same design from multiple answers. Your resulting code must always be functionally correct, i.e., match the golden output. In your report you need to clearly answer the effect of following optimizations on your design. You can test other optimizations as you wish, but you do not need to include in the report.
 
 3. Finally, generate your best architecture by combining any number of optimizations that you wish.
 
@@ -99,7 +99,7 @@ It is possible that some optimizations may not have a big (or any effect). Some 
 
 ## 7.   Submission Procedure
 
-You should submit a report as described in the [report instructions for project 1](project1 template).
+You should submit a report as described in the [report instructions for project 1](project1-template).
 
 You must also submit your code (and only your code, not other files). Your code should have everything in it so that we can synthesize it directly. This means that you should use pragmas in your code, and not use the GUI to insert optimization directives. We must be able to only import your fir.cpp/h file and directly synthesize it. You can assume that we have correctly set up the design environment (fir_test.cpp, etc.).
 
