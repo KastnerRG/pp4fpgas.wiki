@@ -1,7 +1,7 @@
 # This Wiki includes lab instructions used in [CSE237C](http://kastner.ucsd.edu/ryan/cse237c/) and [WES237C](http://jacobsschool.ucsd.edu/mas/wes/curriculum.shtml) courses.
 
 # Howto
-* [Submit homeworks](Homework submission)
+* [Submit homeworks](Homework-submission)
 * [Create a bitbucket repository](new bitbucket repo)
 
 # Projects
