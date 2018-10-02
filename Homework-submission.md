@@ -1,4 +1,4 @@
-You must create and setup a repository using [these guidelines](new bitbucket repo) for submitting your projects.
+You must create and setup a repository using [these guidelines](new-bitbucket-repo) for submitting your projects.
 
 # General rules:
 
