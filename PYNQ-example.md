@@ -81,7 +81,7 @@ Under **IP Integrator**, click on **Create Block Design**
 ![block diagram](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/images/pynq9.png)
 
 ### 2.2) Import your design
-Under **Project Manager**, click on **IP Catalog**. Right click on the open window and select **Add Repository**. In the open window navigate to your Vivado&nbsp;HLS project folder and select **pass_to_vivado_hls_folder\solution1\impl\ip**
+Under **Project Manager**, click on **IP Catalog**. Right click inside the newly open 'IP Catalog' tab and select **Add Repository**. In the open window navigate to your Vivado&nbsp;HLS project folder and select **pass_to_vivado_hls_folder\solution1\impl\ip**
 
 ![import](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/images/pynq10.png)
 
