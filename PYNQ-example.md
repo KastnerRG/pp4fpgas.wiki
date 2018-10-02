@@ -13,7 +13,7 @@ Set top function name to **mul_test**
 
 ![top function](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/images/pynq2.png)
 
-Do not add any files to your project and proceed to **part selection** and select **xcz020clg400-1**. 
+Do not add any files to your project and proceed to **part selection** and select **xc7z020clg400-1**. 
 
 ![part number](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/images/pynq3.png)
 
