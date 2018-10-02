@@ -76,7 +76,7 @@ Set default part to **xc7z020clg400-1**.
 
 ![vivado part](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/images/pynq8.png)
 
-Under **Project Manager**, click on **Create Block Design**
+Under **IP Integrator**, click on **Create Block Design**
 
 ![block diagram](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/images/pynq9.png)
 
