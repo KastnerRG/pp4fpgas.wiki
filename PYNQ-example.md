@@ -85,7 +85,7 @@ Under **Project Manager**, click on **IP Catalog**. Right click inside the newly
 
 ![import](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/images/pynq10.png)
 
-In **IP Catalog** search for **mul_test** and add it to your block design.
+In **IP Catalog** search for **mul_test**, double click on it and add it to your block design.
 
 ![add ip](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/images/pynq11.png)
 
