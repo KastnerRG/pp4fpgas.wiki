@@ -1,4 +1,4 @@
-# PYNQ Example Tutorial
+# PYNQ Tutorial
 In this example we implement ``` f(x) = 2x``` as an IP on PYNQ. 
 
 ## 1) Vivado_HLS: C/C++ to RTL
