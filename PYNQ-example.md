@@ -135,7 +135,7 @@ ol.download()
 mul_ip=MMIO(0x43C00000, 0x10000)
 
 mul_ip.write(0x18, 5)
-print("add a:", add_ip.read(0x18)) 
+print("input:", mul_ip.read(0x18)) 
 mul_ip.write(0x00, 1)
-print("add y:", add_ip.read(0x10)) 
+print("output:", mul_ip.read(0x10)) 
 ```
