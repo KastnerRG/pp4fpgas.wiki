@@ -72,7 +72,7 @@ Select **RTL Project** and check **Do not specify sources at this time**.
 
 ![new project2](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/images/pynq7.png)
 
-Set default part to **xcz020clg400-1**.
+Set default part to **xc7z020clg400-1**.
 
 ![vivado part](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/images/pynq8.png)
 
