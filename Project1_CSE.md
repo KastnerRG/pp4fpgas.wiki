@@ -40,9 +40,6 @@ You can download the project files here:
     * ug871-vivado-high-level-synthesis-tutorial.pdf - Various tutorials for Vivado HLS
 
 * demo folder: Demo folder for 11 tap filter (For WES only)
-    * host_fir.c - unfinished host program
-    * exe_script.sh - execution script
-    * plot_script.p - plotting script
     * input.dat - input chirp signal
 
 
