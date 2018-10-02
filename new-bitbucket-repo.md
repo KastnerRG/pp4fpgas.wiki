@@ -17,5 +17,6 @@ Your repositories must follow these policies:
 **Instructor** and **TAs** bitbucket account names:
 
 * Ryan Kastner: **kastner**
-* Quentin Gautier: **qkgautier**
 * Alireza Khodamoradi: **akhodamoradiUCSD**
+* Quentin Gautier: **qkgautier**
+* Grady Kestler: **gkestler**
