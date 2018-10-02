@@ -2,7 +2,7 @@
 
 # Howto
 * [Submit homeworks](Homework-submission)
-* [Create a bitbucket repository](new bitbucket repo)
+* [Create a bitbucket repository](new-bitbucket-repo)
 
 # Projects
 * ## Project 1
