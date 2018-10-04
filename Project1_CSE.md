@@ -39,7 +39,7 @@ You can download the project files here:
 * Tutorial folder:
     * ug871-vivado-high-level-synthesis-tutorial.pdf - Various tutorials for Vivado HLS
 
-* demo folder: Demo folder for 11 tap filter (For WES only)
+* demo folder: Demo folder for 11 tap filter
     * input.dat - input chirp signal
 
 
