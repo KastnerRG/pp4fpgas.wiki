@@ -20,3 +20,4 @@ Your repositories must follow these policies:
 * Alireza Khodamoradi: **akhodamoradiUCSD**
 * Quentin Gautier: **qkgautier**
 * Grady Kestler: **gkestler**
+* Michael Barrow: **michael_barrow**
