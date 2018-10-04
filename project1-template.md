@@ -8,7 +8,7 @@
 
 
 
-## Demo (WES students only)
+## Demo 
 
 * Submit your code (only host code)
 
