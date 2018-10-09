@@ -53,13 +53,13 @@ The first goal of this project is to generate a functionally correct HLS design 
 
 ## 5.   FIR11
 
-The first step for the project is to get a functionally correct design working for an 11 tap FIR filter. For this, you will need to use the Vivado HLS tool, and finish the function body of “void fir()” in the file fir.cpp to implement the filter. You can test the correctness of your code by using the provided testbench. This code does not need to be highly optimized; you will work on creating optimized code later. It just needs to work correctly.
+The first step for the project is to get a functionally correct design working for an 11 tap FIR filter. For this, you will need to use the Vivado HLS tool, and finish the function body of “void fir()” in the file fir.cpp to implement the filter. You can test the correctness of your code by using the provided testbench. This code does not need to be highly optimized; you will work on creating optimized code later. It just needs to work correctly. **Use the provided script.tcl to create your project.**
 
 ## 6.   FIR128 Instructions
 
 You must complete the following  tasks:
 
-1. First, implement a functionally correct, but not optimized, 128 tap FIR filter. This is your *baseline* implementation.
+1. First, implement a functionally correct, but not optimized, 128 tap FIR filter. This is your *baseline* implementation.  **Use the provided script.tcl to create your project.**
 2. Then generate one or multiple designs that will help you answer the questions in [your report](project1-template). In your answers, you should reference the design that you generated for your experiment. You can reference the same design from multiple answers. Your resulting code must always be functionally correct, i.e., match the golden output. In your report you need to clearly answer the effect of following optimizations on your design. You can test other optimizations as you wish, but you do not need to include in the report.
 
 3. Finally, generate your best architecture by combining any number of optimizations that you wish.
