@@ -58,17 +58,15 @@ The provided zip file has a number of subfolders and files corresponding to the 
  
     * Project2_model.slx: Simulink model file. You do not have to edit or do anything with this file though it could be useful for understanding the overall application better.
 
-* **(WES students only) Demo folder:** Demo folder for Phase Detector
+* **(WES students only) Demo folder:** Demo folder for Phase Detector.
 
-    * host.c - unfinished host program
-
-    * exe_script.sh - execution script
-
-    * plot_script.p - plotting script
+    * host.ipynb - Jupiter notebook host file
 
     * input_i.dat - input I signal
 
     * input_q.data - input Q signal
+
+    * out_gold.dat - golden output
 
 ## 3. Tasks
 
