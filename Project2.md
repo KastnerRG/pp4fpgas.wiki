@@ -155,7 +155,7 @@ Your repo must contains a folder named "project2" at the top-level. This folder 
 
 * Folder **cordic_LUT:** cordiccart2pol.h | cordiccart2pol.cpp | cordiccart2pol_test.cpp | <report1> | <report2> … 
 
-* Folder **Demo (WES students only):** phasedetector.h | phasedetector.cpp | .bit | .tcl
+* Folder **Demo (WES students only):** host.ipynb | phasedetector.h | phasedetector.cpp | .bit | .tcl
 
 * **Note:** change <report rpt/xml> by both the .rpt **and** the .xml files in the *<solution>/syn/report* folder.
 
