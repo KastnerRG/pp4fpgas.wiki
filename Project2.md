@@ -91,12 +91,7 @@ The final goal is to implement this phase detector. To achieve this goal, you wi
 
 ## 4. Demo (WES students only)
 
-Again, the final task integrates the phase detector onto a Zedboard. Implement the receiver design on the board. This process is mostly similar to the demo in your Project 1, but you need to modify the way you transfer data using the wrapper based on the data types. The expected output is as shown below:
-
-![5.png](https://bitbucket.org/repo/yrKGeR/images/827885794-5.png)
-
-You should submit the graph with your final write up as proof that you got it to work. Of course, we also reserve the right to see the demo in person.
-
+Again, the final task integrates the phase detector onto a PYNQ. Implement the receiver design on the board. This process is mostly similar to your second lab, but you need to modify your HLS code for streaming interface.
 
 You also should see these outputs:
 
@@ -160,7 +155,7 @@ Your repo must contains a folder named "project2" at the top-level. This folder 
 
 * Folder **cordic_LUT:** cordiccart2pol.h | cordiccart2pol.cpp | cordiccart2pol_test.cpp | <report1> | <report2> … 
 
-* Folder **Demo (WES students only):** host.cpp | bitstream | results.[jpg|png]
+* Folder **Demo (WES students only):** phasedetector.h | phasedetector.cpp | .bit | .tcl
 
 * **Note:** change <report rpt/xml> by both the .rpt **and** the .xml files in the *<solution>/syn/report* folder.
 
@@ -174,6 +169,6 @@ Your repo must contains a folder named "project2" at the top-level. This folder 
 
 **50 points:** Response to the questions in your report. Points will be deducted based upon poor presentation, grammar, formatting, spelling, etc. Results should be discussed succinctly but with a enough detail to understand your architectures and tradeoffs. Figures should be well thought out and described in the text. Spelling errors are unacceptable. 
 
-**50 points (WES only):** Correct working project on Zedboard.
+**50 points (WES only):** Correct working project on PYNQ.
 
 **Note on cheating:** Each partner member is responsible for understanding everything in the report. If you do not understand part of the report, then I consider this cheating.
