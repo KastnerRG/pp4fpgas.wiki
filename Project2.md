@@ -78,7 +78,7 @@ The final goal is to implement this phase detector. To achieve this goal, you wi
 
 1.    Implement the complex matched filter and verify it with the given testbench. This matched filter consists of four FIR filter modules which are similar to the ones in your Project 1. For the purpose of debugging, if you plot the outputs of this step, you should expect the waveforms as shown in the figure below. Or more simply just make sure that that testbench passes.
 
-    ![3.png](https://bitbucket.org/repo/yrKGeR/images/4080839265-3.png)
+![results](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/images/project2_3.png)
 	
 2.    Implement the CORDIC HLS code and verify it with the given testbench.
 
