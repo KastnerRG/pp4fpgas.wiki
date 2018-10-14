@@ -72,7 +72,7 @@ The provided zip file has a number of subfolders and files corresponding to the 
 
 In this project, you will build a phase detector to process the given a complex signal (I and Q or real and imaginary parts) demonstrated in the figure below.
 
-![1.png](https://bitbucket.org/repo/yrKGeR/images/2706435417-1.png)
+![tasks](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/images/project2_1.png)
 
 The final goal is to implement this phase detector. To achieve this goal, you will need to finish the following tasks:
 
