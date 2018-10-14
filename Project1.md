@@ -14,13 +14,13 @@ You should start this assignment by understanding the 11 tap FIR filter, and imp
 
 ## 2.   Preparation
 
-Before you start, we strongly suggest that you go through these high-level synthesis tutorials: Lab 1, Lab 2 and Lab 3 in this document: *ug871-vivado-high-level-synthesis-tutorial.pdf*. You can find this document and lab files at [here](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/Vivado_HLS_Tutorial.zip).
+Before you start, we strongly suggest that you go through these high-level synthesis tutorials: Lab 1, Lab 2 and Lab 3 in this document: *ug871-vivado-high-level-synthesis-tutorial.pdf*. You can find this document and lab files at [here](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/Vivado_HLS_Tutorial.zip?raw=true).
 
 ## 3.   Materials
 
 You can download the project files here:
 
-* [project1.zip](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/project1.zip)
+* [project1.zip](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/project1.zip?raw=true)
 
 * fir11 folder: 11 tap fir filter
     * fir.cpp - Implements top level function
