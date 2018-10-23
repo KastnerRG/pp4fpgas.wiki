@@ -80,7 +80,7 @@ The final goal is to implement this phase detector. To achieve this goal, you wi
 
 ![results](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/images/project2_3.png)
 	
-2.    Implement the CORDIC HLS code and verify it with the given testbench.
+2.    Implement the CORDIC HLS code and verify it with the given testbench. Note that the testbench may not cover all cases; in fact, it may be poor. You are encouraged to create a more extensive testbench to ensure that your code is correct.
 
 3.    Connect the complex matched filter and CORDIC modules to implement the receiver. Verify this overall design with the given testbench. For the purpose of debugging, if you plot the outputs of this step, you should expect the waveforms as shown in the figure below.
 
