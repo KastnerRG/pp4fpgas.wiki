@@ -6,7 +6,7 @@ The goal of this project is to design architectures that implement the Discrete 
 
 ## 2.   Materials
 
-[download link](https://bitbucket.org/akhodamoradiUCSD/237c_data_files/downloads/project3_student.zip)
+[download link](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/project3.zip?raw=true)
 
 You can find the following files in the zip file. These are divided into four folders, dft_8_precomputed, dft_32_precomputed, dft_256_precomputed and dft_1024_precomputed. Each of these folders has its own testbench, out.gold.dat file, and coefficients.h file. 
 
