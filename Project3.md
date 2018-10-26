@@ -67,7 +67,7 @@ You should use float for all data types. You do not need to perform bitwidth opt
 ## 6.   Submission Procedure 
 
 You must also submit your code (and only your code, not other files, not HLS project files). Your code should have everything in it so that we can synthesize it directly. This means that you should use pragmas in your code, and not use the GUI to insert optimization directives. We must be able to only import your source file and directly synthesize it. If you change testbench files to answer questions, please submit them as well. You can assume that we have correctly set up the design environment (dft.cpp, dft.h, etc.).
-You must follow the file structure below. We use automated scripts to pull your data, so DOUBLE CHECK your file/folder names to make sure it corresponds to the instructions.
+You must follow the file structure below. We use automated scripts to pull your data, so double check your file/folder names to make sure it corresponds to the instructions.
 Your repo must contains a folder named "project3" at the top-level. This folder must be organized as follows (similar as project1 or project2):
 
 **Contents** :
