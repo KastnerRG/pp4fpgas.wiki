@@ -8,11 +8,11 @@ The goal of this project is to design architectures that implement the Discrete 
 
 [download link](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/project3.zip?raw=true)
 
-You can find the following files in the zip file. These are divided into four folders, dft_8_precomputed, dft_32_precomputed, dft_256_precomputed and dft_1024_precomputed. Each of these folders has its own testbench, out.gold.dat file, and coefficients.h file. 
+You can find the following files in the zip file. These are divided into five folders, dft_8_precomputed, dft_32_precomputed, dft_256_precomputed, dft_1024_precomputed, and Demo. Each of the first four folders has its own testbench, out.gold.dat file, and coefficients.h file. 
 
-Each folder contains following files:
+Each *dft_xx_precomputed* folder contains following files:
 
-* dft.cpp - The baseline implementation for the dft function.
+* dft.cpp - the baseline implementation for the dft function.
 
 * dft.h - header file
 
@@ -24,7 +24,13 @@ Each folder contains following files:
 
 * script.tcl and directives.tcl file to create the project. 
 
-* At this time, we provide a template for report, please read more about this in **6. Submission Procedure**
+Demo folder contains three files:
+
+* project3_host.ipynb - this file has your demo instructions. It provides two examples for streaming and using interrupts. You should use the examples to create your host program.
+
+* fact_intrpt.bit - this is used for an example in your demo instructions
+
+* fact_intrpt.tcl - this is used for an example in your demo instructions
 
 ## 3.   Project Goal
 
@@ -66,6 +72,8 @@ You should use float for all data types. You do not need to perform bitwidth opt
 
 ## 6. Demo
 
+From downloaded materials for this project, copy the *Demo* folder to a your PYNQ board and start by going through the examples. Required files are provided to run everything before the second example. For the second example and your host program, you need to copy your DFT *.bit* and *.tcl* files to this folder on your PYNQ. You have to complete the code in *project3_host.ipynb* for your host program.
+
 ## 7. Submission Procedure 
 
 You must also submit your code (and only your code, not other files, not HLS project files). Your code should have everything in it so that we can synthesize it directly. This means that you should use pragmas in your code, and not use the GUI to insert optimization directives. We must be able to only import your source file and directly synthesize it. If you change testbench files to answer questions, please submit them as well. You can assume that we have correctly set up the design environment (dft.cpp, dft.h, etc.).
@@ -76,21 +84,24 @@ Your repo must contains a folder named "project3" at the top-level. This folder 
 
 * Report.pdf
 
-* Folder “dft256_baseline"
+* Folder *dft256_baseline*
 
-* Folder “dft256_optimized1”
+* Folder *dft256_optimized1*
 
-* Folder “dft256_optimized2”
+* Folder *dft256_optimized2*
 
 *  …
 
-* Folder “dft256_dataflow”
+* Folder *dft256_dataflow*
 
-* Folder “dft256_best”
+* Folder *dft256_best”
 
-* Folder “dft1024_best”
+* Folder *dft1024_best*
 
-* Folder “dft1024_bonus” (if you have)
+* Folder *dft1024_bonus* (if you have)
 
 * Make sure each folder contains the source code (only) and the reports (rpt and xml).
+
 * Do **not** submit DFT 8 and 32.
+
+* Folder *Demo*: dft.bit | dft.tcl | project3_host.ipynb
