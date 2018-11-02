@@ -147,11 +147,13 @@ Your repo must contains a folder named "project2" at the top-level. This folder 
 
 * Folder **cordic_optimized2:** cordiccart2pol.h | cordiccart2pol.cpp | script.tcl | <report rpt/xml>
 
-* Folder **cordic_optimized3:** cordiccart2pol.h | cordiccart2pol.cpp | script.tcl | <report rpt/xml>
+* ...
 
 * Folder **phasedetector_optimized1:** phasedetector.h | phasedetector.cpp | cordiccart2pol.cpp | fir.cpp | script.tcl | <report rpt/xml>
 
 * Folder **phasedetector_optimized2:** phasedetector.h | phasedetector.cpp | cordiccart2pol.cpp | fir.cpp | script.tcl | <report rpt/xml>
+
+* ...
 
 * Folder **cordic_LUT:** cordiccart2pol.h | cordiccart2pol.cpp | cordiccart2pol_test.cpp | <report1> | <report2> … 
 
