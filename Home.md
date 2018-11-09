@@ -15,3 +15,6 @@
 
 * ## Project 3
      * [Instructions](Project3)
+
+* ## Project 4
+     * [Instructions](Project4)
