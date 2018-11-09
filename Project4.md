@@ -138,9 +138,11 @@ The software version has a nested for loop structure that does not allow Vivado 
 
 ## **6. Demo on PYNQ**
 
-The final part is to integrate the receiver onto the PYNQ using proper interface to transmit data to the OFDM receiver, and receive the decoded data back from your hardware implementation in the programmable logic. You should use the Jupyter Notebook to show the transmitted and received data as you have done in previous projects.
+The final part is to integrate the receiver onto the PYNQ using a proper interface to transmit data to the OFDM receiver, and receive the decoded data back from your hardware implementation in the programmable logic.
 
 We provided the general framework for creating different PL-PS interfaces and Jupyter Notebook host applications in previous labs. You should use that to create this demo. We will not be providing you with anything more than what was given in previous labs.
+
+**The end of your Jupyter notebook must contain code that verifies your output.** Your can either use the provided input/output, and plot the received data against the golden output, or compare custom signals against a software version of OFDM (similar to what is done in the previous project).
 
 ## **7. Submission Procedure**
 
