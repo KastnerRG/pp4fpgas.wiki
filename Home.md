@@ -22,7 +22,7 @@
 
 * ## [Lab 2](https://github.com/KastnerRG/pp4fpgas/wiki/PYNQ-example)
 
-* ## Lab 3
+* ## [Lab 3-1](https://bitbucket.org/akhodamoradi/pynq_interface/wiki/AXI_DMA) [Lab 3_2](https://bitbucket.org/akhodamoradi/pynq_interface/wiki/AXI_DMA_2)
 
 * ## Lab 4
 
