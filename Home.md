@@ -7,8 +7,6 @@
 # Projects
 * ## Project 1
      * [Instructions](Project1)
-     * [Demo](Project1_WES_Demo)
-     * [Report](project1-template)
 
 * ## Project 2
      * [Instructions](Project2)
