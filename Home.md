@@ -5,17 +5,17 @@
 * [Create a bitbucket repository](new-bitbucket-repo)
 
 # Projects
-* ## Project 1 - FIR
-     * [Instructions](Project1)
+* ## Project 1
+     * [FIR](Project1)
 
-* ## Project 2 - Phase Detector
-     * [Instructions](Project2)
+* ## Project 2
+     * [Phase Detector](Project2)
 
-* ## Project 3 - DFT
-     * [Instructions](Project3)
+* ## Project 3
+     * [DFT](Project3)
 
-* ## Project 4 - OFDM Rx
-     * [Instructions](Project4)
+* ## Project 4
+     * [OFDM Rx](Project4)
 
 # Labs
 * ## Lab 1
