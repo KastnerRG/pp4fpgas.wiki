@@ -24,6 +24,6 @@
 
 * ## Lab 3: [Part 1](https://bitbucket.org/akhodamoradi/pynq_interface/wiki/AXI_DMA) [Part 2](https://bitbucket.org/akhodamoradi/pynq_interface/wiki/AXI_DMA_2)
 
-* ## Lab 4
+* ## [Lab 4](https://bitbucket.org/akhodamoradi/pynq_interface/wiki/Interrupt)
 
 * ## [Lab 5](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/Lab5.ipynb)
