@@ -20,7 +20,7 @@
 # Labs
 * ## [Lab 1](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/Lab1.zip?raw=true)
 
-* ## Lab 2
+* ## [Lab 2](https://github.com/KastnerRG/pp4fpgas/wiki/PYNQ-example)
 
 * ## Lab 3
 
