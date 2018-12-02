@@ -26,4 +26,4 @@
 
 * ## Lab 4
 
-* ## Lab 5
+* ## [Lab 5](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/Lab5.ipynb)
